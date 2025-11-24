@@ -1,0 +1,68 @@
+{
+  "name": "ai-interview-question-generator",
+  "version": "1.0.0",
+  "description": "An intelligent system that automatically generates customized interview questions using AI and NLP",
+  "keywords": [
+    "ai",
+    "interview",
+    "questions",
+    "generator",
+    "nlp",
+    "gemini",
+    "nextjs",
+    "typescript"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ai-interview-question-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/ai-interview-question-generator/issues"
+  },
+  "homepage": "https://github.com/yourusername/ai-interview-question-generator#readme",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@headlessui/react": "^1.7.12",
+    "@heroicons/react": "^2.0.16",
+    "@next/font": "13.2.1",
+    "@types/node": "18.14.1",
+    "@types/react": "18.0.28",
+    "@types/react-dom": "18.0.11",
+    "@types/sqlite3": "^3.1.11",
+    "eslint": "8.34.0",
+    "eslint-config-next": "13.2.1",
+    "eventsource": "^2.0.2",
+    "eventsource-parser": "^0.1.0",
+    "framer-motion": "^10.0.0",
+    "next": "^13.0.6",
+    "next-auth": "^4.24.11",
+    "node-fetch": "^3.3.0",
+    "openai": "^3.1.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-hot-toast": "^2.4.0",
+    "react-use-measure": "^2.1.1",
+    "sqlite3": "^5.1.7",
+    "typescript": "4.9.5"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "autoprefixer": "^10.4.13",
+    "jest": "^30.2.0",
+    "jest-environment-jsdom": "^30.2.0",
+    "node-mocks-http": "^1.17.2",
+    "postcss": "^8.4.21",
+    "tailwindcss": "^3.2.7"
+  }
+}
